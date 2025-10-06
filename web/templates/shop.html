@@ -1,0 +1,36 @@
+{% extends 'admin_page.html' %}
+
+{% block title %} ARTKEN | Shop {% endblock %}
+
+{% block content %}
+    <div id="shop">
+        <h1>Shop</h1>
+        <div id="search">
+            <form method="post" action="/search">
+                <input id="search-input" type="text" name="q" placeholder="Search for items">
+                <button type="submit" id="search-btn">Search</button>
+            </form>
+        </div>
+        {% if items | length < 1 %}
+            <h1>Shop is empty</h1>
+        {% else %}
+            {% for item in items %}
+                <div class="item">
+                    <div class="item-img">
+                        <img src="../static/media/{{ item.product_picture }}" alt="photo">
+                    </div>
+                    <div class="item-info">
+                        <h3>{{ item.product_name }}</h3>
+                        <p>Previous Price: {{ item.previous_price }} TND</p>
+                        <p>Current Price: {{ item.current_price }} TND</p>
+                        <p>Stock: {{ item.in_stock }} Items</p>
+                        <div class="buttons">
+                            <a href="/update-item/{{ item.id }}">Update Item</a>
+                            <a href="/delete-item/{{ item.id }}">Delete Item</a>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        {% endif %}
+    </div>
+{% endblock %}

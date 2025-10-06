@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <script src="https://kit.fontawesome.com/78763ffc71.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../static/css/form.css">
+    <title>{%block title%} {%endblock%}</title>
+</head>
+<body id="login-body">
+    <section id="login-container">
+        <h3>{%block formhead%} {%endblock%}</h3>
+        <form method="post" id="login-form">
+            {%block form%} 
+            {%endblock%}
+        </form>
+    {%block link%} 
+    
+    {%endblock%}
+    </section>
+</body>
+</html>

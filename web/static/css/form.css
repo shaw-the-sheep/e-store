@@ -1,0 +1,151 @@
+#login-body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background-image: url('../img/login-bg.png'); /* Add the image */
+    background-size: cover;                   /* Make the image cover the entire background */
+    background-repeat: no-repeat;             /* Prevent tiling */
+    background-position: center;              /* Center the image */
+    background-attachment: fixed; 
+    position: relative;
+    overflow: hidden;
+}
+
+#login-body::before {
+    content: ''; /* Creates the pseudo-element */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: inherit; /* Inherit the background of the body */
+    filter: blur(4px); /* Apply the blur effect */
+    z-index: -1
+}
+
+#login-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 40%;
+    height: 600px;
+    background-color: rgba(12, 48, 50, 0.663);
+    border: 3px solid #000000;
+    border-radius: 25px;
+    max-width: 400px;
+}
+
+#login-container h3{
+    text-align: center;
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 600;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    text-shadow: 5px 5px 10px rgba(251, 251, 251, 0.459);
+}
+
+#login-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 25px;
+}
+
+#login-form .oneline{
+    width: 70%;
+    padding: 5px;
+}
+
+#login-form .oneline input[type="email"], #login-form .oneline input[type="text"]{
+    width: 90%;
+    height: 30px;
+    margin: 10px;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+}
+
+#login-form .oneline input[type="text"]{
+    width: 90%;
+    height: 30px;
+    margin: 10px;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+}
+
+#login-form .oneline input[type="password"]{
+    width: 90%;
+    height: 30px;
+    margin: 10px;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+}
+#login-form .oneline input[type="email"]:focus{
+    border:none;
+    outline: none;
+}
+#login-form .oneline input[type="text"]:focus{
+    border:none;
+    outline: none;
+}
+#login-form .oneline input[type="password"]:focus{
+    border:none;
+    outline: none;
+}
+#login-form .oneline input[type="email"]:hover{
+    box-shadow: 15px 15px 20px rgba(254, 254, 254, 0.3);
+    border: 1px solid #000000;
+}
+
+#login-form .oneline input[type="text"]:hover{
+    box-shadow: 15px 15px 20px rgba(254, 254, 254, 0.3);
+    border: 1px solid #000000;
+}
+
+#login-form .oneline input[type="password"]:hover{
+    box-shadow: 15px 15px 20px rgba(254, 254, 254, 0.3);
+    border: 1px solid #000000;
+}
+
+
+#submit, #change_password{
+    width: 150px;
+    height: 50px;
+    margin: 10px;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #066317;
+    color: #f5f3f3;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0,3s ease;
+}
+
+#submit:hover{
+    background-color: #12ac3b;
+    box-shadow: 15px 15px 20px rgba(54, 170, 33, 0.3);
+}
+
+#login-container a{
+    text-decoration: underline;
+    color: #fff;
+    margin: 10px;
+    font-size: 1.1rem;
+    font-weight: 200;
+}
+
+#login-container a:hover{
+    color: #2340b1;
+}

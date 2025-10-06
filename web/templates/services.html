@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="../static/css/style.css">
+    <link rel="stylesheet" href="../static/css/services.css">
+    <script src="https://kit.fontawesome.com/78763ffc71.js" crossorigin="anonymous"></script>
+    <title>ARTKEN | Services</title>
+</head>
+<body>
+    <section id="header">
+        <div id="logo">
+            <img src="../static/img/logo.png" alt="logo">
+        </div>
+        <ul id="navbar">
+            <li><a href="/">Home</a></li>
+            <li><a class="active" href="services">Services</a></li>
+            <li><a href="about">About</a></li>
+            <li><a href="contact">Contact</a></li>
+            <li>
+                <div class="navbar">
+                    <button class="dropdown-btn">Menu</button>
+                    <div class="dropdown-content">
+                        <a href="profile/{{ current_user.id }}">Profile</a>
+                        <a href="orders">Orders</a>
+                        <a href="login">Login</a>
+                        <a href="singup">Sign up</a>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <section id="features">
+        <div class="info">
+            <div class="fe-box">
+                <img class="img" src="../static/img/f1.png" alt="oline order">
+            </div>
+            <div class="description">
+                <h2>Online Order</h2>
+                <p>Details of the service</p>
+            </div>
+        </div>
+        <div class="info">
+            <div class="fe-box">
+                <img class="img" src="../static/img/f2.png" alt="free shipment">
+            </div>
+            <div class="description">
+                <h2>Free Shipment/assembly</h2>
+                <p>Details of the service</p>
+            </div>
+        </div>
+        <div class="info">
+            <div class="fe-box">
+                <img class="img" src="../static/img/f3.png" alt="Payment">
+            </div>
+            <div class="description">
+                <h2>Payment on Delivery</h2>
+                <p>Details of the service</p>
+            </div>
+        </div>      
+        <div class="info">
+            <div class="fe-box">
+                <img class="img" src="../static/img/f4.png" alt="promotion">
+            </div>
+            <div class="description">
+                <h2>Promotions</h2>
+                <p>Details of the service</p>
+            </div>
+        </div>
+        <div class="info">
+            <div class="fe-box">
+                <img class="img" src="../static/img/f5.png" alt="Happy Customer">
+            </div>
+            <div class="description">
+                <h2>Happy Customer</h2> 
+                <p>Details of the service</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="footer">
+        <div class="col">
+            <img src="../static/img/logo.png" alt="logo">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong> 562 Wellington Road, Street 32, San Francisco</p>
+            <p><strong>Phone:</strong> +01 2222 365 /(+91) 01 2345 6789</p>
+            <p><strong>Hours:</strong> 10:00 - 18:00, Mon - Sat</p>
+        </div>
+        <div class="col">
+            <div class="follow">
+                <h4>Follow Us</h4>
+                <div class="icon">
+                    <a href=""><i class="fab fa-facebook-f"></i></a>
+                    <a href=""><i class="fab fa-twitter"></i></a>
+                    <a href=""><i class="fab fa-instagram"></i></a>
+                    <a href=""><i class="fab fa-pinterest-p"></i></a>
+                    <a href=""><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

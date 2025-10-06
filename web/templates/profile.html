@@ -1,0 +1,20 @@
+{% extends "hf.html" %}
+
+{% block title %} ARTKEN | Profile {% endblock %}
+
+{% block content %}
+    <section id="content">  
+        <div id="profile">
+            <h1>Profile</h1>
+            <br>
+            <h4>Welcome {{ current_user.username }}</h4>
+        </div>
+
+        <div id="info">
+            <h6>Email: {{ current_user.email }}</h6>
+            <h6>Username: {{ current_user.username }}</h6>
+            <h6>Address: {{ current_user.address }}</h6>
+            <a href="/change_password/{{ current_user.id }}">change_password</a>
+        </div>
+    </section>
+{% endblock %}

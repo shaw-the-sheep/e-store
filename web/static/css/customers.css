@@ -1,0 +1,47 @@
+#table{
+    width: 100%;
+    border-collapse: collapse;
+    padding: 20px;
+    font-size: 1.3rem;
+    font-family: sans-serif;
+    min-width: 400px;
+}
+
+#table th{
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 10px;
+    text-align: left;
+    z-index: 2;
+    border-bottom: solid 5px black;
+    background-color: rgb(53, 121, 216);
+}
+
+#table td{
+    padding: 10px;
+    text-align: left;
+}
+
+#table tr:hover{
+    border-bottom: solid 2px black;
+    z-index: 2;
+    box-shadow: 5px 0 10px rgba(0, 0, 0, 0.3);
+}
+
+#table tr:nth-child(even){
+    background-color: #d7ecf8;
+}
+
+#table tr:nth-child(odd){
+    background-color: #a3dbfb;
+}
+
+#table td a{
+    text-decoration: none;
+    color: black;
+    background-color: rgb(238, 189, 98);
+}
+
+#table td a:visited{
+color: black;
+}

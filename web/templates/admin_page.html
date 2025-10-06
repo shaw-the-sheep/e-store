@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>ARTKEN | {% block title %} {% endblock %}</title>
+    <script src="https://kit.fontawesome.com/78763ffc71.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../static/css/style.css">
+    <link rel="stylesheet" href="../static/css/add_item.css">
+    <link rel="stylesheet" href="../static/css/shop.css">
+</head>
+<body> 
+    <section id="header">
+        <div id="logo">
+            <a href="base.html"><img src="../static/img/logo.png" alt="logo"></a>
+        </div>
+        <ul id="navbar">
+            <li><a class="active" href="/dashboard">Dashboard</a></li>
+            <li><a href="/customers">Customers</a></li>
+            <li><a href="/shop">View Items</a></li>
+            <li><a href="/add-item">Add Item</a></li>
+            <li><a href="/view-orders">Orders</a></li>
+            <li>
+                <div class="navbar">
+                    <button class="dropdown-btn">Menu</button>
+                    <div class="dropdown-content">
+                        <a href="profile/{{ current_user.id }}">Profile</a>
+                        <a href="/logout">Logout</a>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </section>
+    <section id="content">
+        {% block content %} 
+        <h1>This is the admin page</h1>
+        {% endblock %}
+    </section>
+    
+</body>
+</html>

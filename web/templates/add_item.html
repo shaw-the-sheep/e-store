@@ -1,0 +1,44 @@
+{% extends 'admin_page.html' %}
+
+{% block title %} Add Shop Items {% endblock %}
+
+
+{% block content %}
+<div id="add-item">
+    <div id="add-box">
+    <h4>Add Shop Items</h4>
+    <form method="POST", enctype="multipart/form-data">
+        {{ form.hidden_tag() }}
+
+    <div>   {{ form.product_name }} </div>
+    <div>
+        {{ form.category }}
+    </div>
+    <div>
+        {{ form.previous_price }}
+    </div>
+    <div>
+        {{ form.current_price }}
+    </div>
+    <div>
+        {{ form.details }}
+    </div>
+    <div>
+        {{ form.in_stock }}
+    </div>
+    <div>
+        {{ form.product_picture }}
+    </div>
+    <div id="flash-box">
+        <label for="flash"> Flash Sale </label>
+        {{ form.flash_sale }}
+    </div>
+    <div>
+        {{ form.add_product() }}
+    </div>
+    </div>
+</form>
+
+</div>
+
+{% endblock %}

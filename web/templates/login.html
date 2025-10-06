@@ -1,0 +1,20 @@
+{% extends "form.html" %}
+
+{% block title %} ARTKEN | Login {% endblock %}
+
+{% block formhead %} Login {% endblock %}
+
+{% block form %}
+            {{form.hidden_tag()}}
+            <div class="oneline">{{ form.username }}</div>
+            <div class="oneline">{{ form.password }}</div>
+            <div>
+                 {{ form.submit() }}
+            </div>
+{% endblock %}
+
+{% block link %}
+
+        <a href="/signup">Signup for free</a>
+
+{% endblock %}

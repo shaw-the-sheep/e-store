@@ -1,0 +1,38 @@
+#about{
+    background-color: rgb(235, 247, 247);
+}
+
+#about-container{
+    display: flex;
+    align-content: center;
+    justify-content: flex-start;
+    margin-left: 50px;
+    width: 100%;
+    padding: 20px;
+}
+
+#about-txt, #Contact-txt, #location{
+    padding: 25px;
+}
+
+#location{
+    display: flex;
+    align-content: center;
+    justify-content: flex-start;
+    margin-left: 50px;
+    width: 100%;
+    padding: 20px;
+}
+
+#location iframe{
+    width: 100%;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 15px 15px 20px rgba(0, 0, 0, 0.03);
+}
+
+#location div{
+    padding: 20px;
+
+}
+
